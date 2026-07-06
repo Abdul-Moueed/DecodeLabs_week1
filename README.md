@@ -1,5 +1,5 @@
 # DecodeLabs_week1
-Making Basic chatbot using python
+# Making Basic chatbot using python
 responses = {
     "hello": "Hello! How can I help you?",
     "hi": "Hi! Nice to meet you.",
